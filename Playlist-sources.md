@@ -3,5 +3,6 @@ IPTV FTW! does not host any content or even know where to find streams on its ow
 Feel free to suggest additions or changes to this page. If any channels in any of these playlists are broken or missing, please contact the owner of the playlists directly. If any valid playlist files do not load correctly in IPTV FTW!, please log an Issue in this Github project.
 
 ## Suggested playlists
+* [World-wide channels](https://github.com/iptv-org/iptv)
 * [Australian free-to-air channels](https://www.matthuisman.nz/2019/01/live-au-iptv-channels-on-android.html)
 * [New Zealand free-to-air channels](https://www.matthuisman.nz/2018/12/how-to-live-nz-iptv-channels-on-android.html)
